@@ -20,12 +20,12 @@
 </head>
 <body>
   <h1>Privacy Policy — Spacebar Preview</h1>
-  <p class="updated">Last updated: November 13, 2026</p>
+  <p class="updated">Last updated: December 3, 2026</p>
 
   <p>
     Spacebar Preview ("the app") is a Windows system tray utility that shows a
-    quick preview of the file selected in File Explorer or on the desktop when
-    you press the Space key.
+    quick preview of the file selected in File Explorer, on the desktop or in a standard Open or Save
+    dialog when you press the Space key.
   </p>
 
   <h2>Data Collection</h2>
@@ -39,8 +39,8 @@
   <h2>Keyboard Input</h2>
   <p>
     To open the preview with the Space key, the app watches key presses while
-    it is running. It only reacts to Space, Esc, Enter and the arrow keys when
-    File Explorer, the desktop or the preview window is active. Key presses are
+    it is running. It only reacts to Space, Esc, Enter, F11 and the arrow keys when
+    File Explorer, the desktop, a standard Open or Save dialog or the preview window is active. Key presses are
     examined in memory as they happen and are never recorded, logged, stored or
     transmitted. To avoid opening a preview while you type a file name in File
     Explorer, the app keeps only the time of the last key press in memory, not
@@ -51,7 +51,9 @@
   <p>
     When you ask for a preview, the app reads which items are selected in File
     Explorer or on the desktop, and reads the selected file or folder from your
-    disk to display it. Files are opened read-only and are never modified,
+    disk to display it. In a standard Open or Save dialog of another app, it reads
+    only the current folder and the names of the selected items, using the Windows
+    accessibility interface (UI Automation); nothing else in that app is read. Files are opened read-only and are never modified,
     uploaded or copied anywhere outside your computer. Some formats are
     displayed using preview handlers that are already installed in Windows
     (for example, by Microsoft Office); those components run on your device and
@@ -60,9 +62,10 @@
 
   <h2>Web Content in Previews</h2>
   <p>
-    PDF, video, audio, Markdown, HTML and Word documents are displayed with
-    Microsoft Edge WebView2, a component of Windows. Scripts in previewed HTML,
-    Markdown and office documents are disabled, and links you click open in
+    PDF, video, audio, Markdown, HTML, Word documents, e-books, Jupyter notebooks
+    and web fonts are displayed with
+    Microsoft Edge WebView2, a component of Windows. Scripts in previewed files,
+    including PDF documents, are disabled, and links you click open in
     your default web browser. Previews work offline: if a previewed file refers
     to online content (for example, an image hosted on a website), that content
     is <strong>not</strong> loaded, and the SmartScreen reputation check of
